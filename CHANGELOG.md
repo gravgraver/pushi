@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Python 3.15 as the reference version of the code checks
 * Releases built on Python 3.15
+* Line endings of the files normalized to LF
 
 ### Fixed
 
