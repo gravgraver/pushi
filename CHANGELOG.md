@@ -189,10 +189,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Updated GitHub Actions checkout to v6 in all Python workflows
 * Improved JavaScript client code quality with ESLint-compliant patterns (`Boolean()`, `new Error()`, unused params)
-* Renamed ESLint config to ESM format (`eslint.config.js` â†’ `eslint.config.mjs`)
+* Renamed ESLint config to ESM format (`eslint.config.js` → `eslint.config.mjs`)
 * Moved `examples/web-push/client.py` to `examples/base/notify.py` for reusability across examples
 * Updated Web Push README to reference new examples structure
-* SMTP configuration now resolves with priority: app-level smtp_url â†’ global SMTP_URL â†’ individual SMTP_* environment variables
+* SMTP configuration now resolves with priority: app-level smtp_url → global SMTP_URL → individual SMTP_* environment variables
 * Added `.env` to `.gitignore` for local environment configuration
 * Renamed Mail model, MailHandler, and MailController to SMTP, SMTPHandler, and SMTPController for consistency
 * Web Push API endpoints now require session authentication instead of `app_key` query parameter
@@ -205,7 +205,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* Fixed typo in JavaScript client: "underyling" â†’ "underlying"
+* Fixed typo in JavaScript client: "underyling" → "underlying"
 
 ## [0.4.8] - 2026-01-08
 
@@ -308,4 +308,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Made the `timestamp` field indexed in the event
 * Changed default sorting field from `_id` to `id`
-* 
