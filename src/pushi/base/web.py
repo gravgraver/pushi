@@ -344,4 +344,3 @@ class WebHandler(handler.Handler):
             web.delete()
 
         return webs
-        
